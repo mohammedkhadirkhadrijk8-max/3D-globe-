@@ -1,5 +1,7 @@
 # High-Fidelity 3D Interactive Earth Globe
 
+[Open the Three.js source](3D%20model.HTML) · [Portfolio](https://portfolio-khadir.vercel.app/#archive)
+
 An advanced, interactive 3D Earth Globe built with Three.js, OrbitControls, and custom GLSL Shaders for realistic planetary rendering.
 
 ![Realistic Earth Globe](https://unpkg.com/three-globe/example/img/earth-blue-marble.jpg)
