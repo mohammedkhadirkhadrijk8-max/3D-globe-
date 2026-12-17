@@ -20,8 +20,8 @@ An advanced, interactive 3D Earth Globe built with Three.js, OrbitControls, and 
 ## Setup & Running Locally
 1. Clone this repository:
    ```bash
-   git clone <your-repo-url>
-   cd "3 D model globe"
+   git clone https://github.com/mohammedkhadirkhadrijk8-max/3D-globe-.git
+   cd 3D-globe-
    ```
 2. Run a local web server (e.g., using Python or http-server):
    ```bash
@@ -31,7 +31,7 @@ An advanced, interactive 3D Earth Globe built with Three.js, OrbitControls, and 
    ```bash
    python3 -m http.server 8080
    ```
-3. Open `http://localhost:8080/3D model.HTML` in your web browser.
+3. Open `http://localhost:8080/3D%20model.HTML` in your web browser.
 
 ## Built With
 - [Three.js](https://threejs.org/) - 3D library
